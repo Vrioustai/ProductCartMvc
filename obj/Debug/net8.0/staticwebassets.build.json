@@ -1,0 +1,846 @@
+{
+  "Version": 1,
+  "Hash": "/WqxhFQOC9YJKcDAgneo1hm20lm31GikrzSGwKj5WOU=",
+  "Source": "ProductCartMvc",
+  "BasePath": "_content/ProductCartMvc",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ProductCartMvc\\wwwroot",
+      "Source": "ProductCartMvc",
+      "ContentRoot": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\",
+      "BasePath": "_content/ProductCartMvc",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\css\\site.css",
+      "SourceId": "ProductCartMvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\",
+      "BasePath": "_content/ProductCartMvc",
+      "RelativePath": "css/site#[.{fingerprint}]?.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "xhpap8w4jo",
+      "Integrity": "lXjrQh/mJe1Kgcetir9/e8QzPz7YeD3E3ITFy3jUVZw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\asus.jpg",
+      "SourceId": "ProductCartMvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\",
+      "BasePath": "_content/ProductCartMvc",
+      "RelativePath": "images/products/asus#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "cr9f28jskv",
+      "Integrity": "KHEAXwJxQvJYjQqU7f8JYgJtrg96ZEiF7nO52ychQh0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\products\\asus.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\DareU_EK87.jpg",
+      "SourceId": "ProductCartMvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\",
+      "BasePath": "_content/ProductCartMvc",
+      "RelativePath": "images/products/DareU_EK87#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3ih2b4g8v5",
+      "Integrity": "G0AspBGWelVEQMM68clFhQucG8NHiox91eX8td391yA=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\products\\DareU_EK87.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\dell.jpg",
+      "SourceId": "ProductCartMvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\",
+      "BasePath": "_content/ProductCartMvc",
+      "RelativePath": "images/products/dell#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "o0g0bs4by9",
+      "Integrity": "GCxTH1BG1FF6bHFcsJr+LVp+kxcDlnREhxxotC/Bm/A=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\products\\dell.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\lg.jpg",
+      "SourceId": "ProductCartMvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\",
+      "BasePath": "_content/ProductCartMvc",
+      "RelativePath": "images/products/lg#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "kiwzsnm2c6",
+      "Integrity": "XMc3ibXfZwJ4aNCccUOsRpGEkZgmE0CqnPyL5PXt8wU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\products\\lg.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\LogitechM331.jpg",
+      "SourceId": "ProductCartMvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\",
+      "BasePath": "_content/ProductCartMvc",
+      "RelativePath": "images/products/LogitechM331#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3d0ow7xn8c",
+      "Integrity": "14PQnehmBU8FkM7FxGvulVHORZMHWAGJgUqoTwnrvQs=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\products\\LogitechM331.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\SonyWH-CH520.jpg",
+      "SourceId": "ProductCartMvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\",
+      "BasePath": "_content/ProductCartMvc",
+      "RelativePath": "images/products/SonyWH-CH520#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "dg4fafa80a",
+      "Integrity": "s7UEWWdUc1yt1nRvN5MDbd7SHn/hADBrfMRdRSTq8ic=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\products\\SonyWH-CH520.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\js\\site.js",
+      "SourceId": "ProductCartMvc",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\",
+      "BasePath": "_content/ProductCartMvc",
+      "RelativePath": "js/site#[.{fingerprint}]?.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "j5fvap9pbd",
+      "Integrity": "iYOUFTfnfm2JlH5GIL56R7yDwO1xoDAxHjJM4EVvuz4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\site.js"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lXjrQh/mJe1Kgcetir9/e8QzPz7YeD3E3ITFy3jUVZw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 08 Apr 2026 06:57:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lXjrQh/mJe1Kgcetir9/e8QzPz7YeD3E3ITFy3jUVZw="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.xhpap8w4jo.css",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lXjrQh/mJe1Kgcetir9/e8QzPz7YeD3E3ITFy3jUVZw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 08 Apr 2026 06:57:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xhpap8w4jo"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lXjrQh/mJe1Kgcetir9/e8QzPz7YeD3E3ITFy3jUVZw="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/asus.cr9f28jskv.jpg",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\asus.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KHEAXwJxQvJYjQqU7f8JYgJtrg96ZEiF7nO52ychQh0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:36:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cr9f28jskv"
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/asus.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-KHEAXwJxQvJYjQqU7f8JYgJtrg96ZEiF7nO52ychQh0="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/asus.jpg",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\asus.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KHEAXwJxQvJYjQqU7f8JYgJtrg96ZEiF7nO52ychQh0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:36:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-KHEAXwJxQvJYjQqU7f8JYgJtrg96ZEiF7nO52ychQh0="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/DareU_EK87.3ih2b4g8v5.jpg",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\DareU_EK87.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G0AspBGWelVEQMM68clFhQucG8NHiox91eX8td391yA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:37:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3ih2b4g8v5"
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/DareU_EK87.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-G0AspBGWelVEQMM68clFhQucG8NHiox91eX8td391yA="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/DareU_EK87.jpg",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\DareU_EK87.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G0AspBGWelVEQMM68clFhQucG8NHiox91eX8td391yA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:37:35 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-G0AspBGWelVEQMM68clFhQucG8NHiox91eX8td391yA="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/dell.jpg",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\dell.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5440"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GCxTH1BG1FF6bHFcsJr+LVp+kxcDlnREhxxotC/Bm/A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:35:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-GCxTH1BG1FF6bHFcsJr+LVp+kxcDlnREhxxotC/Bm/A="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/dell.o0g0bs4by9.jpg",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\dell.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5440"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GCxTH1BG1FF6bHFcsJr+LVp+kxcDlnREhxxotC/Bm/A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:35:14 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "o0g0bs4by9"
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/dell.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-GCxTH1BG1FF6bHFcsJr+LVp+kxcDlnREhxxotC/Bm/A="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/lg.jpg",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\lg.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8412"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XMc3ibXfZwJ4aNCccUOsRpGEkZgmE0CqnPyL5PXt8wU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:36:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XMc3ibXfZwJ4aNCccUOsRpGEkZgmE0CqnPyL5PXt8wU="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/lg.kiwzsnm2c6.jpg",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\lg.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8412"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XMc3ibXfZwJ4aNCccUOsRpGEkZgmE0CqnPyL5PXt8wU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:36:28 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "kiwzsnm2c6"
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/lg.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XMc3ibXfZwJ4aNCccUOsRpGEkZgmE0CqnPyL5PXt8wU="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/LogitechM331.3d0ow7xn8c.jpg",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\LogitechM331.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5806"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"14PQnehmBU8FkM7FxGvulVHORZMHWAGJgUqoTwnrvQs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:38:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3d0ow7xn8c"
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/LogitechM331.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-14PQnehmBU8FkM7FxGvulVHORZMHWAGJgUqoTwnrvQs="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/LogitechM331.jpg",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\LogitechM331.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5806"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"14PQnehmBU8FkM7FxGvulVHORZMHWAGJgUqoTwnrvQs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:38:06 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-14PQnehmBU8FkM7FxGvulVHORZMHWAGJgUqoTwnrvQs="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/SonyWH-CH520.dg4fafa80a.jpg",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\SonyWH-CH520.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4922"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"s7UEWWdUc1yt1nRvN5MDbd7SHn/hADBrfMRdRSTq8ic=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:37:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dg4fafa80a"
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/SonyWH-CH520.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-s7UEWWdUc1yt1nRvN5MDbd7SHn/hADBrfMRdRSTq8ic="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/SonyWH-CH520.jpg",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\SonyWH-CH520.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4922"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"s7UEWWdUc1yt1nRvN5MDbd7SHn/hADBrfMRdRSTq8ic=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:37:08 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-s7UEWWdUc1yt1nRvN5MDbd7SHn/hADBrfMRdRSTq8ic="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.j5fvap9pbd.js",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\js\\site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1564"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iYOUFTfnfm2JlH5GIL56R7yDwO1xoDAxHjJM4EVvuz4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 08 Apr 2026 06:57:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "j5fvap9pbd"
+        },
+        {
+          "Name": "label",
+          "Value": "js/site.js"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iYOUFTfnfm2JlH5GIL56R7yDwO1xoDAxHjJM4EVvuz4="
+        }
+      ]
+    },
+    {
+      "Route": "js/site.js",
+      "AssetFile": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\js\\site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1564"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iYOUFTfnfm2JlH5GIL56R7yDwO1xoDAxHjJM4EVvuz4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 08 Apr 2026 06:57:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iYOUFTfnfm2JlH5GIL56R7yDwO1xoDAxHjJM4EVvuz4="
+        }
+      ]
+    }
+  ]
+}

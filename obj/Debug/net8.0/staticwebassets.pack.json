@@ -1,0 +1,57 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\DareU_EK87.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\DareU_EK87.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\LogitechM331.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\LogitechM331.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\SonyWH-CH520.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\SonyWH-CH520.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\asus.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\asus.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\dell.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\dell.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\images\\products\\lg.jpg",
+      "PackagePath": "staticwebassets\\images\\products\\lg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\Vrious\\Desktop\\ProductCartMvc\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ProductCartMvc.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.ProductCartMvc.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.ProductCartMvc.props",
+      "PackagePath": "build\\ProductCartMvc.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.ProductCartMvc.props",
+      "PackagePath": "buildMultiTargeting\\ProductCartMvc.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.ProductCartMvc.props",
+      "PackagePath": "buildTransitive\\ProductCartMvc.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

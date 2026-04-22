@@ -1,0 +1,33 @@
+@{
+    ViewData["Title"] = "Dashboard";
+    var latest = ViewBag.LatestProducts as List<Product>;
+}
+
+<h2 class="mb-4">Trang quản trị</h2>
+<div class="row g-3 mb-4">
+    <div class="col-md-4"><div class="card p-3"><h5>Tổng sản phẩm</h5><div class="display-6">@ViewBag.TotalProducts</div></div></div>
+    <div class="col-md-4"><div class="card p-3"><h5>Tổng danh mục</h5><div class="display-6">@ViewBag.TotalCategories</div></div></div>
+    <div class="col-md-4"><div class="card p-3"><h5>Sản phẩm nổi bật</h5><div class="display-6">@ViewBag.FeaturedProducts</div></div></div>
+</div>
+<div class="d-flex gap-2 mb-3">
+    <a asp-area="Admin" asp-controller="Product" asp-action="Index" class="btn btn-primary">Quản lý sản phẩm</a>
+    <a asp-area="Admin" asp-controller="Category" asp-action="Index" class="btn btn-outline-primary">Quản lý danh mục</a>
+</div>
+
+@if (latest != null)
+{
+    <h4>Sản phẩm mới nhất</h4>
+    <table class="table table-bordered">
+        <thead><tr><th>Tên</th><th>Danh mục</th><th>Giá</th></tr></thead>
+        <tbody>
+        @foreach (var item in latest)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.Category?.Name</td>
+                <td>@item.Price.ToString("N0") đ</td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}

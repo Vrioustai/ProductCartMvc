@@ -1,0 +1,28 @@
+@model Product
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+}
+
+<div class="row g-4">
+    <div class="col-md-5">
+        <img src="@Model.ImageUrl" class="img-fluid rounded shadow-sm" alt="@Model.Name" />
+    </div>
+    <div class="col-md-7">
+        <h2>@Model.Name</h2>
+        <p class="text-muted">Danh mục: @Model.Category?.Name</p>
+        <p>@Model.Description</p>
+        <p class="display-6 text-danger">@Model.Price.ToString("N0") đ</p>
+        <p>Tồn kho: @Model.Stock</p>
+        <div class="d-flex gap-2">
+            <button class="btn btn-primary add-to-cart" data-product-id="@Model.Id">Thêm vào giỏ hàng</button>
+            <a asp-action="Index" class="btn btn-outline-secondary">Quay lại</a>
+        </div>
+    </div>
+</div>
+
+@Html.AntiForgeryToken()
+@section Scripts {
+<script>
+setupAddToCart();
+</script>
+}

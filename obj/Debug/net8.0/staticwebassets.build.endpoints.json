@@ -1,0 +1,662 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "css/site.css",
+      "AssetFile": "css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lXjrQh/mJe1Kgcetir9/e8QzPz7YeD3E3ITFy3jUVZw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 08 Apr 2026 06:57:58 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-lXjrQh/mJe1Kgcetir9/e8QzPz7YeD3E3ITFy3jUVZw="
+        }
+      ]
+    },
+    {
+      "Route": "css/site.xhpap8w4jo.css",
+      "AssetFile": "css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "137"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"lXjrQh/mJe1Kgcetir9/e8QzPz7YeD3E3ITFy3jUVZw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 08 Apr 2026 06:57:58 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "xhpap8w4jo"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-lXjrQh/mJe1Kgcetir9/e8QzPz7YeD3E3ITFy3jUVZw="
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/DareU_EK87.3ih2b4g8v5.jpg",
+      "AssetFile": "images/products/DareU_EK87.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G0AspBGWelVEQMM68clFhQucG8NHiox91eX8td391yA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:37:35 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3ih2b4g8v5"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-G0AspBGWelVEQMM68clFhQucG8NHiox91eX8td391yA="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/DareU_EK87.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/DareU_EK87.jpg",
+      "AssetFile": "images/products/DareU_EK87.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"G0AspBGWelVEQMM68clFhQucG8NHiox91eX8td391yA=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:37:35 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-G0AspBGWelVEQMM68clFhQucG8NHiox91eX8td391yA="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/LogitechM331.3d0ow7xn8c.jpg",
+      "AssetFile": "images/products/LogitechM331.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5806"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"14PQnehmBU8FkM7FxGvulVHORZMHWAGJgUqoTwnrvQs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:38:06 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3d0ow7xn8c"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-14PQnehmBU8FkM7FxGvulVHORZMHWAGJgUqoTwnrvQs="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/LogitechM331.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/LogitechM331.jpg",
+      "AssetFile": "images/products/LogitechM331.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5806"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"14PQnehmBU8FkM7FxGvulVHORZMHWAGJgUqoTwnrvQs=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:38:06 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-14PQnehmBU8FkM7FxGvulVHORZMHWAGJgUqoTwnrvQs="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/SonyWH-CH520.dg4fafa80a.jpg",
+      "AssetFile": "images/products/SonyWH-CH520.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4922"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"s7UEWWdUc1yt1nRvN5MDbd7SHn/hADBrfMRdRSTq8ic=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:37:08 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "dg4fafa80a"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-s7UEWWdUc1yt1nRvN5MDbd7SHn/hADBrfMRdRSTq8ic="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/SonyWH-CH520.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/SonyWH-CH520.jpg",
+      "AssetFile": "images/products/SonyWH-CH520.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4922"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"s7UEWWdUc1yt1nRvN5MDbd7SHn/hADBrfMRdRSTq8ic=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:37:08 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-s7UEWWdUc1yt1nRvN5MDbd7SHn/hADBrfMRdRSTq8ic="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/asus.cr9f28jskv.jpg",
+      "AssetFile": "images/products/asus.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KHEAXwJxQvJYjQqU7f8JYgJtrg96ZEiF7nO52ychQh0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:36:14 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cr9f28jskv"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-KHEAXwJxQvJYjQqU7f8JYgJtrg96ZEiF7nO52ychQh0="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/asus.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/asus.jpg",
+      "AssetFile": "images/products/asus.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6342"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"KHEAXwJxQvJYjQqU7f8JYgJtrg96ZEiF7nO52ychQh0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:36:14 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-KHEAXwJxQvJYjQqU7f8JYgJtrg96ZEiF7nO52ychQh0="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/dell.jpg",
+      "AssetFile": "images/products/dell.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5440"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GCxTH1BG1FF6bHFcsJr+LVp+kxcDlnREhxxotC/Bm/A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:35:14 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-GCxTH1BG1FF6bHFcsJr+LVp+kxcDlnREhxxotC/Bm/A="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/dell.o0g0bs4by9.jpg",
+      "AssetFile": "images/products/dell.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "5440"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"GCxTH1BG1FF6bHFcsJr+LVp+kxcDlnREhxxotC/Bm/A=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:35:14 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "o0g0bs4by9"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-GCxTH1BG1FF6bHFcsJr+LVp+kxcDlnREhxxotC/Bm/A="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/dell.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "images/products/lg.jpg",
+      "AssetFile": "images/products/lg.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8412"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XMc3ibXfZwJ4aNCccUOsRpGEkZgmE0CqnPyL5PXt8wU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:36:28 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-XMc3ibXfZwJ4aNCccUOsRpGEkZgmE0CqnPyL5PXt8wU="
+        }
+      ]
+    },
+    {
+      "Route": "images/products/lg.kiwzsnm2c6.jpg",
+      "AssetFile": "images/products/lg.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "8412"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"XMc3ibXfZwJ4aNCccUOsRpGEkZgmE0CqnPyL5PXt8wU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 18 Apr 2026 13:36:28 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "kiwzsnm2c6"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-XMc3ibXfZwJ4aNCccUOsRpGEkZgmE0CqnPyL5PXt8wU="
+        },
+        {
+          "Name": "label",
+          "Value": "images/products/lg.jpg"
+        }
+      ]
+    },
+    {
+      "Route": "js/site.j5fvap9pbd.js",
+      "AssetFile": "js/site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1564"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iYOUFTfnfm2JlH5GIL56R7yDwO1xoDAxHjJM4EVvuz4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 08 Apr 2026 06:57:58 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "j5fvap9pbd"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-iYOUFTfnfm2JlH5GIL56R7yDwO1xoDAxHjJM4EVvuz4="
+        },
+        {
+          "Name": "label",
+          "Value": "js/site.js"
+        }
+      ]
+    },
+    {
+      "Route": "js/site.js",
+      "AssetFile": "js/site.js",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "1564"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/javascript"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"iYOUFTfnfm2JlH5GIL56R7yDwO1xoDAxHjJM4EVvuz4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 08 Apr 2026 06:57:58 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-iYOUFTfnfm2JlH5GIL56R7yDwO1xoDAxHjJM4EVvuz4="
+        }
+      ]
+    }
+  ]
+}

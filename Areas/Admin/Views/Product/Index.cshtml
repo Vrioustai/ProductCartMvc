@@ -1,0 +1,24 @@
+@model IEnumerable<Product>
+@{ ViewData["Title"] = "Quản lý sản phẩm"; }
+<h2>Quản lý sản phẩm</h2>
+<p><a asp-action="Create" class="btn btn-success">Thêm sản phẩm</a></p>
+<table class="table table-bordered table-striped align-middle">
+    <thead><tr><th>Tên</th><th>Danh mục</th><th>Giá</th><th>Tồn kho</th><th>Nổi bật</th><th></th></tr></thead>
+    <tbody>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Name</td>
+            <td>@item.Category?.Name</td>
+            <td>@item.Price.ToString("N0") đ</td>
+            <td>@item.Stock</td>
+            <td>@(item.IsFeatured ? "Có" : "Không")</td>
+            <td>
+                <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-sm btn-outline-info">Xem</a>
+                <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-sm btn-primary">Sửa</a>
+                <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-sm btn-danger">Xóa</a>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>

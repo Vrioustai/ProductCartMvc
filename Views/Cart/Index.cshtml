@@ -1,0 +1,57 @@
+@model List<CartItem>
+@{
+    ViewData["Title"] = "Giỏ hàng";
+    var total = Model.Sum(x => x.SubTotal);
+}
+
+<h2 class="mb-3">Giỏ hàng</h2>
+@if (!Model.Any())
+{
+    <div class="alert alert-info">Giỏ hàng đang trống.</div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-bordered align-middle">
+            <thead>
+                <tr>
+                    <th>Sản phẩm</th>
+                    <th>Giá</th>
+                    <th>Số lượng</th>
+                    <th>Thành tiền</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.ProductName</td>
+                    <td>@item.Price.ToString("N0") đ</td>
+                    <td>
+                        <div class="d-flex gap-2">
+                            <a asp-action="Decrease" asp-route-productId="@item.ProductId" class="btn btn-sm btn-outline-secondary">-</a>
+                            <span>@item.Quantity</span>
+                            <a asp-action="Increase" asp-route-productId="@item.ProductId" class="btn btn-sm btn-outline-secondary">+</a>
+                        </div>
+                    </td>
+                    <td>@item.SubTotal.ToString("N0") đ</td>
+                    <td>
+                        <a asp-action="Remove" asp-route-productId="@item.ProductId" class="btn btn-sm btn-danger">Xóa</a>
+                    </td>
+                </tr>
+            }
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th colspan="3" class="text-end">Tổng cộng</th>
+                    <th colspan="2" class="text-danger">@total.ToString("N0") đ</th>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+    <div class="d-flex gap-2">
+        <a asp-controller="Product" asp-action="Index" class="btn btn-outline-primary">Tiếp tục mua hàng</a>
+        <a asp-action="Clear" class="btn btn-outline-danger">Xóa toàn bộ giỏ</a>
+    </div>
+}
